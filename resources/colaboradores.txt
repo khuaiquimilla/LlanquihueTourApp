@@ -1,0 +1,5 @@
+Juan Perez;Guia;Los Pinos 123;Puerto Varas
+Maria Paz;Operador;San Martin 345;Llanquihue
+Pedro Gonzalez;Proveedor;Costanera 90;Frutillar
+Ana Rios;Guia;Las Rosas 020;Lonquimay
+Luis Soto;Operador;Avenida Sur 10;Puerto Montt

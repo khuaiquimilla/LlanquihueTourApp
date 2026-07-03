@@ -1,0 +1,5 @@
+Ruta de los Colonos;cultural;15000
+Sabores del Sur;gastronómico;25000
+Circuito Lago Llanquihue;lacustre;18000
+Ruta de la Cerveza;gastronómico;22000
+Trekking Volcán Osorno;aventura;30000
