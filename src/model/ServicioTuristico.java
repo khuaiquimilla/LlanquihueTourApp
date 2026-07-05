@@ -19,6 +19,12 @@ public class ServicioTuristico {
     public Integer getDuracionHoras() { return duracionHoras; }
     public void setDuracionHoras(Integer duracionHoras) { this.duracionHoras = duracionHoras; }
 
+    // Este método imprime los dátos básicos comunes a cualquier servicio turístico.
+
+    public void mostrarInformacion() {
+        System.out.print("Servicio: " + nombre + " (Duración: " + duracionHoras + " horas)");
+    }
+
     // toString
     @Override
     public String toString() {

@@ -1,6 +1,6 @@
 package model;
 
-public class PaseoLacustre extends ServicioTuristico{
+public class PaseoLacustre extends ServicioTuristico {
 
     // Declaración de variables de PaseoLacustre
     private String tipoEmbarcacion;
@@ -14,6 +14,14 @@ public class PaseoLacustre extends ServicioTuristico{
     // Getters y Setters
     public String getTipoEmbarcacion() { return tipoEmbarcacion; }
     public void setTipoEmbarcacion(String tipoEmbarcacion) { this.tipoEmbarcacion = tipoEmbarcacion; }
+
+    // Sobrescritura del método
+    @Override
+    public void mostrarInformacion() {
+        // Llama al print de la superclase y le añade el tipo de embarcación
+        super.mostrarInformacion();
+        System.out.println(" - Categoría: Paseo Lacustre [Embarcación: " + tipoEmbarcacion + "].");
+    }
 
     // toString
     @Override

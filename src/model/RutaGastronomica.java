@@ -1,6 +1,6 @@
 package model;
 
-public class RutaGastronomica extends ServicioTuristico{
+public class RutaGastronomica extends ServicioTuristico {
 
     // Declaración de variables de RutaGastronómica
     private Integer numeroDeParadas;
@@ -14,6 +14,14 @@ public class RutaGastronomica extends ServicioTuristico{
     // Getters y Setters
     public Integer getNumeroDeParadas() { return numeroDeParadas; }
     public void setNumeroDeParadas(Integer numeroDeParadas) { this.numeroDeParadas = numeroDeParadas; }
+
+    // Sobrescritura del método
+    @Override
+    public void mostrarInformacion() {
+        // Llama al print de la superclase y le añade el dato de paradas gastronómicas
+        super.mostrarInformacion();
+        System.out.println(" - Categoría: Ruta Gastronómica [" + numeroDeParadas + " paradas].");
+    }
 
     // toString
     @Override

@@ -4,12 +4,13 @@ Sistema desarrollado en Java para digitalizar y gestionar la operación de la ag
 
 ---
 
-## 📌 Objetivo de la semana 6: Creando jerarquías de clases con herencia simple
-Durante esta iteración, el objetivo principal fue diseñar e implementar una jerarquía flexible para modelar los distintos servicios turísticos de la agencia.
+Actualización Semana 7: Polimorfismo y Colecciones Genéricas
+En esta iteración, el sistema fue actualizado para dejar atrás los arreglos estáticos y dar paso a estructuras de datos dinámicas, aplicando el pilar del **polimorfismo**.
 
-Se aplicaron los conceptos de **herencia simple**, uso de constructores de la superclase (`super(...)`), y **sobrescritura de métodos** (`@Override` en `toString()`) para reutilizar atributos comunes (como nombre y duración) y añadir atributos específicos según la categoría del servicio.
-
----
+**Mejoras implementadas:**
+* **Colecciones Genéricas:** Se reemplazó el uso de arreglos tradicionales por un `ArrayList<ServicioTuristico>` en la clase `GestorServicios`, permitiendo almacenar dinámicamente cualquier tipo de servicio turístico.
+* **Comportamiento Polimórfico:** Se implementó el método `mostrarInformacion()` en la superclase y se sobrescribió (`@Override`) en cada subclase (`RutaGastronomica`, `PaseoLacustre`, `ExcursionCultural`) para concatenar atributos específicos.
+* **Recorrido Dinámico:** En la clase `Main`, se aplicó un bucle `for-each` para recorrer la colección. Al invocar el método mediante la referencia de la superclase, Java determina en tiempo de ejecución (Late Binding) qué versión del método ejecutar, demostrando el polimorfismo en acción.
 
 ## 🏗️ Estructura del Proyecto y Clases Creadas
 

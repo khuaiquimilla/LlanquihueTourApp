@@ -59,21 +59,18 @@ public class Main {
                 System.out.println(c.toString());
             }
         }
+        // Muestra los servicios Turísticos (Polimorfismo + Colección)
+        System.out.println("\n--- SISTEMA LLANQUIHUE TOUR (SEMANA 7) ---");
+        GestorServicios serviciosGestor = new GestorServicios();
 
-        System.out.println("\n--- SISTEMA LLANQUIHUE TOUR ---");
+        // Recibimos el ArrayList polimórfico
+        ArrayList<ServicioTuristico> listaServicios = serviciosGestor.generarServiciosDePrueba();
 
-        // Instanciamos la clase encargada de los datos
-        GestorServicios servicios = new GestorServicios();
-
-        // Llamamos al método que trae nuestros objetos de prueba
-        ServicioTuristico[] listaServicios = servicios.generarServiciosDePrueba();
-
-        // Recorremos el arreglo y mostramos los objetos por consola
-        for (int i = 0; i < listaServicios.length; i++) {
-            // Se pasa el objeto al println, y se llama automáticamente al método toString() de cada subclase
-            System.out.println("- " + listaServicios[i].toString());
+        // Recorrido polimórfico mediante la referencia de la superclase
+        for (ServicioTuristico s : listaServicios) {
+            s.mostrarInformacion();
         }
 
-
+        System.out.println("\n--- FIN DE LA CARGA DE SERVICIOS ---");
     }
-}
+    }
